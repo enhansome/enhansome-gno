@@ -657,7 +657,7 @@
             "id": 1309634960,
             "language": "Go",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T16:17:10Z",
+            "last_commit": "2026-11-29T16:17:09Z",
             "open_issues": 66,
             "owner": "moul",
             "repo": "gno-contracts",
@@ -1169,7 +1169,7 @@
             "id": 513395287,
             "language": "Go",
             "license": null,
-            "last_commit": "2026-11-28T16:17:25Z",
+            "last_commit": "2026-11-29T16:16:40Z",
             "open_issues": 8,
             "owner": "gnolang",
             "repo": "tx-exports",
@@ -1204,7 +1204,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:18:14.896Z",
+    "last_updated": "2026-11-29T16:25:09.940Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of great gno.land resources by the community.",
